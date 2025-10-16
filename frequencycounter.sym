@@ -1,0 +1,163 @@
+004-005 @READ_PROGRAM_MEMORY8.P1
+004-005 @WRITE_PROGRAM_MEMORY8.P2
+008     PSP_DATA
+008     lcdlat
+008     lcd
+015     CCP_1_LOW
+015     CCP_1
+016     CCP_1_HIGH
+01B     CCP_2
+01B     CCP_2_LOW
+01C     CCP_2_HIGH
+020     @INTERRUPT_AREA
+021     @INTERRUPT_AREA
+022     @INTERRUPT_AREA
+023     @INTERRUPT_AREA
+024     @INTERRUPT_AREA
+025     @INTERRUPT_AREA
+026     @INTERRUPT_AREA
+027-02A f
+02B-02C count1
+02D     i
+02E     @PSTRINGCN7_648.P1
+02E-031 @PRINTF_L32U_648.P2
+02E     lcd_init.i
+02E     MAIN.@SCRATCH1
+02E     @PSTRINGC7_648.@SCRATCH1
+02F     lcd_init.@SCRATCH1
+02F     @PSTRINGC7_648.@SCRATCH2
+02F     @PSTRINGCN7_648.@SCRATCH1
+030     @PSTRINGC7_648.@SCRATCH3
+030     @PSTRINGCN7_648.@SCRATCH2
+031     @PSTRINGC7_648.@SCRATCH4
+031     @PSTRINGCN7_648.@SCRATCH3
+032     @PSTRINGCN7_648.@SCRATCH4
+032     @PRINTF_L32U_648.@SCRATCH1
+033     @PRINTF_L32U_648.@SCRATCH2
+034     @PRINTF_L32U_648.@SCRATCH3
+035     @PRINTF_L32U_648.@SCRATCH4
+036     @PRINTF_L32U_648.@SCRATCH5
+037     @PRINTF_L32U_648.@SCRATCH6
+038     @PRINTF_L32U_648.@SCRATCH7
+039     @PRINTF_L32U_648.@SCRATCH8
+03A     lcd_putc.c
+03A-03D @DIV3232.P1
+03B     lcd_gotoxy.x
+03B     @delay_ms1.P1
+03C     lcd_gotoxy.y
+03D     lcd_gotoxy.address
+03E-041 @DIV3232.P1
+03E     lcd_gotoxy.@SCRATCH1
+03F     lcd_send_byte.address
+040     lcd_send_byte.n
+041     lcd_read_byte.low
+041     lcd_send_byte.@SCRATCH1
+042     lcd_send_nibble.n
+042     lcd_read_byte.high
+042     @DIV3232.@SCRATCH1
+043     lcd_read_byte.@SCRATCH1
+043     @DIV3232.@SCRATCH2
+044     @DIV3232.@SCRATCH3
+045     @DIV3232.@SCRATCH4
+046     @DIV3232.@SCRATCH5
+077     @SCRATCH
+078     @SCRATCH
+078     _RETURN_
+079     @SCRATCH
+07A     @SCRATCH
+07F     @INTERRUPT_AREA
+088     lcdtris
+09C.6   C1OUT
+09C.7   C2OUT
+0FF     @INTERRUPT_AREA
+10D-10E @WRITE_PROGRAM_MEMORY8.P1
+10D-10E @READ_PROGRAM_MEMORY8.P2
+17F     @INTERRUPT_AREA
+1FF     @INTERRUPT_AREA
+27F     @INTERRUPT_AREA
+2FF     @INTERRUPT_AREA
+37F     @INTERRUPT_AREA
+3FF     @INTERRUPT_AREA
+47F     @INTERRUPT_AREA
+4FF     @INTERRUPT_AREA
+57F     @INTERRUPT_AREA
+5FF     @INTERRUPT_AREA
+67F     @INTERRUPT_AREA
+6FF     @INTERRUPT_AREA
+77F     @INTERRUPT_AREA
+7FF     @INTERRUPT_AREA
+87F     @INTERRUPT_AREA
+8FF     @INTERRUPT_AREA
+97F     @INTERRUPT_AREA
+9FF     @INTERRUPT_AREA
+A7F     @INTERRUPT_AREA
+AFF     @INTERRUPT_AREA
+B7F     @INTERRUPT_AREA
+BFF     @INTERRUPT_AREA
+C7F     @INTERRUPT_AREA
+CFF     @INTERRUPT_AREA
+D7F     @INTERRUPT_AREA
+DFF     @INTERRUPT_AREA
+E7F     @INTERRUPT_AREA
+EFF     @INTERRUPT_AREA
+F7F     @INTERRUPT_AREA
+FFF     @INTERRUPT_AREA
+
+ROM Allocation:
+000038  LCD_INIT_STRING.call
+00003C  LCD_INIT_STRING.data
+000040  Timer0_kesme
+000047  Timer1_kesme
+000052  @const669.call
+00005B  @const671.call
+000066  @const672.call
+00006E  @delay_ms1
+000083  lcd_send_nibble
+00008F  lcd_read_nibble
+000095  lcd_send_byte
+00009B  lcd_read_byte
+0000D5  lcd_init
+000108  lcd_gotoxy
+00011A  lcd_putc
+000146  @PSTRINGC7_648
+000191  _1snbekle
+0001A5  @PSTRINGCN7_648
+0001FB  @DIV3232
+00024A  @PRINTF_L32U_648
+0002A3  @cinit1
+0002A3  MAIN
+0002B1  @cinit2
+
+Project Directory:
+    C:\work\elemanlar\ELEKTRONÝK PROJELER\pýc16f877a frekasn metre\FREQUENCYMETER-WITH-CCS-C-FOR-PIC16F877A-main\
+
+Project Files:
+    frequencycounter.c                                      [24-May-25 17:32  CRC=4EEAE00C]
+    ..\..\..\..\..\Program Files (x86)\PICC\Devices\16f877A.h [21-Haz-13 16:04  CRC=4E65664C]
+    ..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h [21-May-12 10:29  CRC=815AEDE8]
+    ..\..\..\..\..\Program Files (x86)\PICC\Drivers\lcd.c   [23-Aðu-12 09:01  CRC=D28E8746]
+
+Source signature=C3C842CC
+
+Units:
+    frequencycounter (main)
+
+Compiler Settings:
+    Processor:      PIC16F877A
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: UNSIGNED: 1,8,16
+    Float,Double:   32,32
+
+Output Files:
+    XREF file:   frequencycounter.xsym
+    Errors:      frequencycounter.err
+    Ext Symbols: frequencycounter.esym
+    INHX8:       frequencycounter.hex
+    Symbols:     frequencycounter.sym
+    List:        frequencycounter.lst
+    Debug/COFF:  frequencycounter.cof
+    Project:     frequencycounter.ccspjt
+    Call Tree:   frequencycounter.tre
+    Statistics:  frequencycounter.STA

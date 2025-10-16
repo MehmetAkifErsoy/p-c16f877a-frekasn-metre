@@ -1,0 +1,69 @@
+
+ROM used:   807/8192 (10%)
+            807/8192 (10%) including unused fragments
+
+            0.7 Average locations per line
+            6.8 Average locations per statement
+
+RAM used:   20/368 (5%) at main() level
+            44/368 (12%) worst case
+
+Stack used: 1 worst case (0 in main + 1 for interrupts)
+Stack size: 8
+
+Lines Stmts  %   Files
+----- ----- ---  -----
+   64    35  29  frequencycounter.c
+  661     0   0  ..\..\..\..\..\Program Files (x86)\PICC\Devices\16f877A.h
+   34     0   0  ..\..\..\..\..\Program Files (x86)\PICC\Drivers\stdbool.h
+  456    84  71  ..\..\..\..\..\Program Files (x86)\PICC\Drivers\lcd.c
+----- -----
+ 1215   119 Total
+
+Page ROM  %  RAM   Vol Diff  Functions:
+---- --- --- ---   --- ----  ----------
+0     21   3    1             @delay_ms1
+0      8   1    0             @const630
+ Inline         3   596  5.9  lcd_read_byte
+0      6   1    0    59  4.2  lcd_read_nibble
+0     12   1    1   179  3.3  lcd_send_nibble
+0     64   8    3   460  4.7  lcd_send_byte
+0     51   6    2   667  5.9  lcd_init
+0     18   2    4   208  6.3  lcd_gotoxy
+0     44   5    1   354  4.7  lcd_putc
+0      7   1    0    13  1.0  Timer0_kesme
+0     11   1    0    43  1.8  Timer1_kesme
+0    132  16    1   681  4.3  MAIN
+0      9   1    0             @const669
+0     75   9    4             @PSTRINGC7_648
+0     11   1    0             @const671
+0      8   1    0   127  2.6  @const672
+0     86  11    5             @PSTRINGCN7_648
+0     79  10   13             @DIV3232
+0     89  11   12   127  2.6  @PRINTF_L32U_648
+0     20   2    0   127  2.6  _1snbekle
+ Inline         0   127  2.6  @cinit1
+
+Program metrics:
+    Functions               14
+    Statements              119
+    Comments                227
+    Volume (V)              6241
+    Difficulty (D)          52.2
+    Effort to implement (E) 325512
+    Time to implement (T)   5 hours, 1 minutes
+    Est Delivered Bugs (B)  2
+    Cyclomatic Complexity   8
+    Maintainability (MI)    102
+
+ Segment     Used  Free
+-----------  ----  ----
+00000-00003     4  0  
+00004-00037    52  0  
+00038-007FF   751  1241  
+00800-00FFF     0  2048  
+01000-017FF     0  2048  
+01800-01FFF     0  2048  
+
+
+

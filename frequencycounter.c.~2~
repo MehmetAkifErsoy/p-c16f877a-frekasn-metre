@@ -1,0 +1,50 @@
+#include <16f877A.h>    
+#include<stdbool.h>
+#fuses XT,NOWDT,NOPROTECT,NOBROWNOUT,NOLVP,NOPUT,NOWRT,NODEBUG,NOCPD 
+#use delay (clock=4MHz)
+#include <lcd.c>
+unsigned int32 f = 0;   
+unsigned int16 count1=0;
+volatile int8 i=0;
+void _1snbekle(void);
+#INT_TIMER0
+void  Timer0_kesme() 
+{
+   count1++;
+}
+#INT_TIMER1
+void  Timer1_kesme() 
+{ 
+   set_timer1(40536);
+   i=i+1;
+}
+void main()
+{
+   setup_psp(PSP_DISABLED);
+   setup_timer_2(T2_DISABLED,0,1); 
+   setup_adc_ports(NO_ANALOGS);
+   setup_adc(ADC_OFF);
+   setup_ccp1(CCP_OFF);
+   setup_ccp2(CCP_OFF);
+   lcd_init();
+
+   // LCD'ye yazý yazdýr
+   lcd_putc("\fIbrahim Cihan Yagci");
+   lcd_gotoxy(1,2);
+   lcd_putc("22180203006");
+
+   // Baþka bir þey yapma, sonsuz döngüye gir.
+   while(TRUE)
+   {
+      // Hiçbir iþlem yapýlmayacak
+   }
+}
+void _1snbekle(void)
+{
+   enable_interrupts(GLOBAL);      
+   set_timer1(40536);//65536-40536=25.000*1/125000=0.2sn 
+   set_timer0(0);
+   while(i<5);
+   i=0;
+   disable_interrupts(GLOBAL);
+}
